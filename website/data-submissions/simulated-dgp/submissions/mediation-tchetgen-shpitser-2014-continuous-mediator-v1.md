@@ -39,12 +39,12 @@ Y=1+0.2X_1+0.3X_2+1.4X_3-2.5A-3.5M+5AM+\epsilon_Y,\quad\epsilon_Y\sim N(0,1).
 
 | Symbol | Meaning | Definition or setting |
 | --- | --- | --- |
-| X1,X2,X3 | Baseline covariates | Distributions and fixed numeric settings above; X is their vector. |
-| A | Treatment | Binary; expit(z)=1/(1+exp(-z)). |
-| M | Mediator | Continuous Gaussian conditional on A,X; unit variance. |
-| Y | Outcome | Continuous; mean is the displayed polynomial in A,M,X. |
-| epsilon_3,epsilon_M,epsilon_Y | Disturbances | Independent standard normal draws per individual; independent of preceding exogenous draws. |
-| i,n | Sampling indices | i=1,...,n independent rows; n=128 in the executed harness check; proposed n=200,1000. |
+| $X_1,\,X_2,\,X_3$ | Baseline covariates | Distributions and fixed numeric settings above; $X$ is their vector. |
+| $A$ | Treatment | Binary; expit(z)=$1/(1+\exp(-z))$. |
+| $M$ | Mediator | Continuous Gaussian conditional on $A$,$X$; unit variance. |
+| $Y$ | Outcome | Continuous; mean is the displayed polynomial in $A$,$M$,$X$. |
+| $\epsilon_3,\,\epsilon_M,\,\epsilon_Y$ | Disturbances | Independent standard normal draws per individual; independent of preceding exogenous draws. |
+| $i,\,n$ | Sampling indices | $i=1,\ldots,n$ independent rows; n=128 in the executed harness check; proposed n=200,1000. |
 
 ## Data-generating process and estimand
 
