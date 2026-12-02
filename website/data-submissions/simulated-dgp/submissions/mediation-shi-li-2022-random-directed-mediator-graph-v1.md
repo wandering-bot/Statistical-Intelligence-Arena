@@ -39,12 +39,12 @@ V_0=A,\quad(V_1,\ldots,V_d)=M,\quad V_{d+1}=Y.
 
 | Symbol | Meaning | Definition or setting |
 | --- | --- | --- |
-| d,p1,p2 | Source dimensions and graph sparsity | 50,.05,.15; source n=100,200; n=128 check. |
-| j,k,i | Indices | 0<=k<j<=d+1; i denotes individual row. |
-| W,B,S,R | Graph coefficients | Independent graph-level draws; fixed across every row and repeated generation; design seed 2917. |
-| V,A,M,Y | Nodes | Source X vector is renamed V to reserve A for exposure; M groups the 50 internally ordered mediator nodes. |
-| epsilon_j | Noise | Independent standard normal per row and node. |
-| M internal arrows | Grouped DAG convention | The group M contains all W[j,k] nonzero mediator-to-mediator arrows; the full numerical W is reproducible from design seed and is internal, not an observed data column. |
+| $d,\,p_1,\,p_2$ | Source dimensions and graph sparsity | 50,.05,.15; source n=100,200; n=128 check. |
+| $j,\,k,\,i$ | Indices | $0\le k\lt j\le d+1$; i denotes individual row. |
+| $W,\,B,\,S,\,R$ | Graph coefficients | Independent graph-level draws; fixed across every row and repeated generation; design seed 2917. |
+| $V,\,A,\,M,\,Y$ | Nodes | Source $X$ vector is renamed $V$ to reserve $A$ for exposure; $M$ groups the 50 internally ordered mediator nodes. |
+| $\epsilon_j$ | Noise | Independent standard normal per row and node. |
+| $M$ internal arrows | Grouped DAG convention | The group $M$ contains all $W_{jk}$ nonzero mediator-to-mediator arrows; the full numerical $W$ is reproducible from design seed and is internal, not an observed data column. |
 
 ## Data-generating process and estimand
 
