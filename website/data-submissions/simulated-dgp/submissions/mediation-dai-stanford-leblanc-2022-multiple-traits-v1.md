@@ -38,12 +38,12 @@ A\sim\mathrm{Bern}(0.2),\quad M_j=\alpha_j A+\epsilon_{M,j},\quad Y_j=\beta_j M_
 
 | Symbol | Meaning | Definition or setting |
 | --- | --- | --- |
-| i,n | Individual rows | Source n=250,1000; check n=128; all pairs share each individual exposure. |
-| j,J | Matched trait index | 1,...,5000; pair-specific outcome Yj receives Mj only. |
-| A | Exposure | Bernoulli(.2). |
-| M_j,Y_j | Observed mediator trait pair | Both continuous; two output columns per pair. |
-| alpha_j,beta_j | Source coefficients with canonical group labels | Coefficients in equations; group sizes100,250,250,4400. |
-| epsilon_M,j;epsilon_Y,j | Disturbances | All standard normal, mutually independent and independent of A. |
+| $i,\,n$ | Individual rows | Source n=250,1000; check n=128; all pairs share each individual exposure. |
+| $j,\,J$ | Matched trait index | 1,...,5000; pair-specific outcome $Y_j$ receives $M_j$ only. |
+| $A$ | Exposure | Bernoulli(.2). |
+| $M_j,\,Y_j$ | Observed mediator trait pair | Both continuous; two output columns per pair. |
+| $\alpha_j,\,\beta_j$ | Source coefficients with canonical group labels | Coefficients in equations; group sizes100,250,250,4400. |
+| $\epsilon_{M,j},\,\epsilon_{Y,j}$ | Disturbances | All standard normal, mutually independent and independent of $A$. |
 
 ## Data-generating process and estimand
 
