@@ -37,12 +37,12 @@ Y\mid A,M\sim\mathrm{Bern}\{\mathrm{expit}(c_2 A+b^TM)\}.
 
 | Symbol | Meaning | Definition or setting |
 | --- | --- | --- |
-| p,j,k,i | Indices and size | p=100 mediators; j,k=1,...,p; i indexes independent people; n=128 smoke check. p is an author package worked-example size, not a claim to rerun the article full grid. |
-| tau,s_tau | Exposure to mediator vector | First five loadings .1,.2,.3,.4,.5; remaining independent N(0,.01^2) once with seed113. s_tau=.01. |
-| c1,c2,rho | Fixed source/package settings | 1,.5,.5, respectively; no baseline confounders (d=0). |
-| b | Outcome mediator vector | Homogeneous first five (3,1.5,0,0,2); contrasting (3,-1.5,0,0,0). All remaining entries zero. |
-| A,M,Y | Observed variables | Continuous exposure A (called X in source); full mediator vector and scalar outcome. |
-| Sigma,epsilon_M,epsilon_Y | Noise | AR1 mediator disturbance jointly normal, independent of A. Y disturbance independent if continuous. Mediator correlation is dependence among coordinates of a person, not between people. |
+| $p,\,j,\,k,\,i$ | Indices and size | p=100 mediators; $j,k=1,\ldots,p$; i indexes independent people; n=128 smoke check. p is an author package worked-example size, not a claim to rerun the article full grid. |
+| $\tau,\,s_\tau$ | Exposure to mediator vector | First five loadings .1,.2,.3,.4,.5; remaining independent $N(0,0.01^2)$ once with seed113. $s_\tau=0.01$. |
+| $c_1,\,c_2,\,\rho$ | Fixed source/package settings | 1,.5,.5, respectively; no baseline confounders (d=0). |
+| $b$ | Outcome mediator vector | Homogeneous first five (3,1.5,0,0,2); contrasting (3,-1.5,0,0,0). All remaining entries zero. |
+| $A,\,M,\,Y$ | Observed variables | Continuous exposure $A$ (called $X$ in source); full mediator vector and scalar outcome. |
+| $\Sigma,\,\epsilon_M,\,\epsilon_Y$ | Noise | AR1 mediator disturbance jointly normal, independent of $A$. $Y$ disturbance independent if continuous. Mediator correlation is dependence among coordinates of a person, not between people. |
 
 ## Data-generating process and estimand
 
