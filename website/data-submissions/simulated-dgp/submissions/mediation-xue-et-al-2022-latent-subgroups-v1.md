@@ -39,11 +39,11 @@ b_1=(1,1,1,0,0,\ldots),\quad b_2=(-1,-1,-1,-1,0,\ldots),\\
 
 | Symbol | Meaning | Definition or setting |
 | --- | --- | --- |
-| i,n,C_i,X_latent | Rows and hidden subgroup | Source n=200 with50 subgroup1 and150 subgroup2; at arbitrary n assign round(n/4) to1 and rest2; permute row order. C_i is hidden. |
-| A_i | Exposure | Independent standard normal within strata. |
-| M_i,j,p | Mediator vector | p=30;j=1,...,30; observed. |
-| b1,b2,theta1,theta2,beta1,beta2,s | Source Figure6 coefficients | All nonzero coefficients explicitly substituted above; s=.5,1,4 scenarios. |
-| epsilon_M,epsilon_Y,I | Noise and identity | Independent within subgroup and across rows given allocation; I is30x30 identity. Latent allocation creates exchangeable stratified sampling rather than iid mixture labels. |
+| $i,\,n,\,C_i,\,X_{\mathrm{latent}}$ | Rows and hidden subgroup | Source n=200 with50 subgroup1 and150 subgroup2; at arbitrary n assign round(n/4) to1 and rest2; permute row order. C_i is hidden. |
+| $A_i$ | Exposure | Independent standard normal within strata. |
+| $M_i,\,j,\,p$ | Mediator vector | p=30;$j=1,\ldots,30$; observed. |
+| $b_1,\,b_2,\,\theta_1,\,\theta_2,\,\beta_1,\,\beta_2,\,s$ | Source Figure6 coefficients | All nonzero coefficients explicitly substituted above; s=.5,1,4 scenarios. |
+| $\epsilon_M,\,\epsilon_Y,\,I$ | Noise and identity | Independent within subgroup and across rows given allocation; $I$ is$30\times30$ identity. Latent allocation creates exchangeable stratified sampling rather than iid mixture labels. |
 
 ## Data-generating process and estimand
 
